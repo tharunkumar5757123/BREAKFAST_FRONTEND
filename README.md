@@ -5,7 +5,7 @@ A full-stack **Breakfast Booking Platform** built using the MERN stack. The appl
 ## 🚀 Live Demo
 
 **Live Application:**
-https://69183513f40f0a00080ead29--inquisitive-pie-7209e0.netlify.app/login
+https://breakfast-frontend-rust.vercel.app/login
 
 ---
 
